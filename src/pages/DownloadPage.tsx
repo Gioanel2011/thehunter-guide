@@ -62,21 +62,25 @@ function WindowsCard({ collapsed, isWindows }: { collapsed: boolean; isWindows: 
       <ul className="mt-4 space-y-1.5 border-t border-ridge/50 pt-3 text-[11px] leading-relaxed text-slate-400">
         <li className="flex gap-1.5">
           <CheckCircle2 size={12} className="mt-0.5 shrink-0 text-moss" />
-          Kein Installationspflicht-Ordner: Portable einfach auf den Desktop legen und starten.
+          <span>Kein Installationspflicht-Ordner: Portable einfach auf den Desktop legen und starten.</span>
         </li>
         <li className="flex gap-1.5">
           <ShieldAlert size={12} className="mt-0.5 shrink-0 text-amber-300" />
-          Die Datei ist nicht signiert – Windows SmartScreen kann nachfragen. Klicke auf{" "}
-          <span className="text-slate-300">„Weitere Informationen“ → „Trotzdem ausführen“</span>. Chrome kann vor
-          dem Download warnen – wähle dort <span className="text-slate-300">„Behalten“</span>.
+          <span>
+            Die Datei ist nicht signiert – Windows SmartScreen kann nachfragen. Klicke auf{" "}
+            <span className="text-slate-300">„Weitere Informationen“ → „Trotzdem ausführen“</span>. Chrome kann vor
+            dem Download warnen – wähle dort <span className="text-slate-300">„Behalten“</span>.
+          </span>
         </li>
         <li className="flex gap-1.5">
           <UserRound size={12} className="mt-0.5 shrink-0 text-slate-500" />
-          Desktop-App speichert getrennt vom Browser. Vorhandene Daten vorher unter{" "}
-          <Link to="/einstellungen" className="text-brass-soft underline-offset-2 hover:underline">
-            Einstellungen → Backup
-          </Link>{" "}
-          exportieren und in der Desktop-App importieren.
+          <span>
+            Desktop-App speichert getrennt vom Browser. Vorhandene Daten vorher unter{" "}
+            <Link to="/einstellungen" className="text-brass-soft underline-offset-2 hover:underline">
+              Einstellungen → Backup
+            </Link>{" "}
+            exportieren und in der Desktop-App importieren.
+          </span>
         </li>
       </ul>
     </>
@@ -172,21 +176,27 @@ function AndroidCard({ installed, canInstall }: { installed: boolean; canInstall
           <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-moss/15 text-[10px] font-bold text-moss">
             1
           </span>
-          Diese Webseite in <b className="text-slate-100">Chrome auf dem Android-Handy</b> öffnen.
+          <span>
+            Diese Webseite in <b className="text-slate-100">Chrome auf dem Android-Handy</b> öffnen.
+          </span>
         </li>
         <li className="flex gap-2">
           <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-moss/15 text-[10px] font-bold text-moss">
             2
           </span>
-          Auf <b className="text-slate-100">„Installieren“</b> tippen – oder oben rechts das Menü{" "}
-          <b className="text-slate-100">⋮</b> →{" "}
-          <b className="text-slate-100">„Zum Startbildschirm hinzufügen“</b> bzw. <b className="text-slate-100">„App installieren“</b>.
+          <span>
+            Auf <b className="text-slate-100">„Installieren“</b> tippen – oder oben rechts das Menü{" "}
+            <b className="text-slate-100">⋮</b> →{" "}
+            <b className="text-slate-100">„Zum Startbildschirm hinzufügen“</b> bzw. <b className="text-slate-100">„App installieren“</b>.
+          </span>
         </li>
         <li className="flex gap-2">
           <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-moss/15 text-[10px] font-bold text-moss">
             3
           </span>
-          Bestätigen – die Field Guide erscheint mit Icon auf dem Startbildschirm und startet ohne Browser-Leiste.
+          <span>
+            Bestätigen – die Field Guide erscheint mit Icon auf dem Startbildschirm und startet ohne Browser-Leiste.
+          </span>
         </li>
       </ol>
 
@@ -243,21 +253,27 @@ function BrowserCard({ canInstall, platform }: { canInstall: boolean; platform: 
       <ul className="mt-4 space-y-2 text-[11.5px] leading-relaxed text-slate-300">
         <li className="flex gap-2">
           <WifiOff size={13} className="mt-0.5 shrink-0 text-moss" />
-          Offline-Nutzung: Reservate, Tier-Lexikon, Waffen, Assistent, Tastenkürzel, Tracker und lokales
-          Challenge-Duell funktionieren ohne Internet.
+          <span>
+            Offline-Nutzung: Reservate, Tier-Lexikon, Waffen, Assistent, Tastenkürzel, Tracker und lokales
+            Challenge-Duell funktionieren ohne Internet.
+          </span>
         </li>
         <li className="flex gap-2">
           <UserRound size={13} className="mt-0.5 shrink-0 text-brass" />
-          Online-Funktionen (Freunde, privater Chat, Online-Duell, Cloud-Sicherung) brauchen eine Anmeldung mit
-          Discord – der Guide bleibt aber auch ohne Konto vollständig nutzbar.
+          <span>
+            Online-Funktionen (Freunde, privater Chat, Online-Duell, Cloud-Sicherung) brauchen eine Anmeldung mit
+            Discord – der Guide bleibt aber auch ohne Konto vollständig nutzbar.
+          </span>
         </li>
         <li className="flex gap-2">
           <CheckCircle2 size={13} className="mt-0.5 shrink-0 text-moss" />
-          Trophäen-Tracker, Favoriten und Karten-Pins werden lokal gespeichert und können unter{" "}
-          <Link to="/einstellungen" className="text-brass-soft underline-offset-2 hover:underline">
-            Einstellungen
-          </Link>{" "}
-          exportiert oder importiert werden.
+          <span>
+            Trophäen-Tracker, Favoriten und Karten-Pins werden lokal gespeichert und können unter{" "}
+            <Link to="/einstellungen" className="text-brass-soft underline-offset-2 hover:underline">
+              Einstellungen
+            </Link>{" "}
+            exportiert oder importiert werden.
+          </span>
         </li>
       </ul>
 

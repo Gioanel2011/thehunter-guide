@@ -353,7 +353,7 @@ const base = [
 export const RESERVES: Reserve[] = base.map((r) => ({
   ...r,
   animalIds: RESERVE_ANIMAL_IDS[r.id] ?? [],
-  mapFile: `${r.id}.jpg`,
+  mapFile: `${r.id}.webp`,
 }));
 
 export const RESERVES_BY_ID: Record<string, Reserve> = Object.fromEntries(RESERVES.map((r) => [r.id, r]));
