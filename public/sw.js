@@ -1,12 +1,12 @@
-/* TheHunter Field Guide – Offline-Service-Worker (nur Production) */
-const CACHE = "cotw-guide-v3";
+﻿/* TheHunter Field Guide â€“ Offline-Service-Worker (nur Production) */
+const CACHE = "cotw-guide-v4";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(CACHE);
       await cache.addAll(["./", "./index.html", "./icon.svg", "./manifest.webmanifest"]);
-      // Bilder nachladen; einzelne Fehler dürfen die Installation nicht abbrechen.
+      // Bilder nachladen; einzelne Fehler dÃ¼rfen die Installation nicht abbrechen.
       try {
         const list = await (await fetch("./media-list.json", { cache: "no-store" })).json();
         await Promise.all(list.map((url) => cache.add(url).catch(() => {})));
