@@ -2,6 +2,8 @@
 
 Persönliches, **100 % offline** funktionierendes Nachschlagewerk für *theHunter: Call of the Wild* – gebaut mit Vite, React, TypeScript und Tailwind CSS.
 
+**Live:** https://gioanel2011.github.io/thehunter-guide/ · **Downloads:** https://github.com/Gioanel2011/thehunter-guide/releases
+
 ## Features
 
 - **20 Reservate** von Hirschfelden bis Intisuyu – mit Region, Beschreibung, Biomen, Freilassungsjahr, Klassenabdeckung und Revier-Tipps.
@@ -57,6 +59,22 @@ Ergebnisse:
 
 Die Desktop-App speichert getrennt vom Browser. Vorhandene Browser-Daten vorher unter **Einstellungen → Daten & Backup** exportieren und in der Desktop-App importieren. Die EXE ist nicht signiert – Windows SmartScreen kann beim ersten Start nachfragen.
 
+## Veröffentlichung (GitHub Pages & Releases)
+
+Die Web-App wird kostenlos über **GitHub Pages** ausgeliefert (Branch `gh-pages`), die Windows-Downloads liegen als **Release-Assets** auf GitHub (zu groß fürs Git-Repo).
+
+```bash
+npm run build:pages   # baut dist/ für GitHub Pages (.nojekyll, ohne EXEs)
+```
+
+Danach den Inhalt von `dist/` auf den Branch `gh-pages` veröffentlichen. Für eine neue Version:
+
+1. Version in `package.json` und `src/pages/DownloadPage.tsx` (`APP_VERSION`, `GITHUB_REPO`) anpassen.
+2. `npm run dist:win` für neue EXEs, dann ein Release `v<version>` anlegen und beide EXEs anhängen.
+3. `npm run build:pages` und `dist/` auf `gh-pages` pushen.
+
+Supabase-Auth-Redirect-URLs: `http://localhost:5173/**`, `http://localhost:5318/callback`, `https://gioanel2011.github.io/thehunter-guide/**`.
+
 ## Karten & Bilder
 
 Tierfotos, Waffenbilder und Reservatskarten liegen fertig unter `public/animals/`, `public/weapons/` und `public/maps/` (WebP). Die Zuordnung steht in der generierten Datei `src/data/media.ts`; im Service Worker werden alle Bilder beim Installieren mit zwischengespeichert.
@@ -94,4 +112,6 @@ Trophäen-Scores, Gewichte und Fell-Wahrscheinlichkeiten sind **Community-Richtw
 
 ## Datenschutz
 
-Es gibt kein Konto, keinen Server und keine Telemetrie. Alle persönlichen Daten bleiben im Browser (`localStorage`, Präfix `cotw-guide:v1:`). Regelmäßig über **Einstellungen → Daten & Backup** exportieren.
+Der Guide selbst funktioniert ohne Konto und ohne Server; persönliche Daten (Tracker, Favoriten, Pins, Einstellungen) bleiben lokal im Browser (`localStorage`, Präfix `cotw-guide:v1:`) bzw. in der Desktop-App. Regelmäßig über **Einstellungen → Daten & Backup** exportieren.
+
+Optional – nur bei Anmeldung mit Discord (Supabase): gespeichert werden Discord-Name, Avatar, E-Mail, Freundesliste, Chatverlauf (serverseitig gefiltert) und Online-Lobbys; die Cloud-Sicherung spiegelt den lokalen Fortschritt ins Konto. Konten können in der App unter **Konto** gelöscht oder exportiert werden.
