@@ -135,6 +135,10 @@ export const ANIMAL_IMAGES: Record<string, string> = {
   "water-buffalo": "animals/water-buffalo.webp",
   "wild-yak": "animals/wild-yak.webp",
   "european-bison": "animals/european-bison.webp",
+  // Ergänzt: Arten ohne Bild im Community-Wiki (Fotos von Wikimedia Commons)
+  "greater-grison": "animals/greater-grison.webp",
+  "black-caiman": "animals/black-caiman.webp",
+  "ankole-watusi": "animals/ankole-watusi.webp",
 };
 
 export const WEAPON_IMAGES: Record<string, string> = {
@@ -178,4 +182,8 @@ export const RESERVE_MAPS: Record<string, MapImage> = {
   "sundarpatan": { src: "maps/sundarpatan.webp", width: 3122, height: 3065 },
   "salzwiesen": { src: "maps/salzwiesen.webp", width: 1280, height: 767 },
   "askiy": { src: "maps/askiy.webp", width: 3489, height: 3488 },
+  // Reservate ohne Wiki-Karte: offizielle Reservats-Embleme als Bild
+  "torr": { src: "maps/torr.webp", width: 802, height: 682 },
+  "intisuyu": { src: "maps/intisuyu.webp", width: 529, height: 415 },
+  "goodnight": { src: "maps/goodnight.webp", width: 575, height: 577 },
 };

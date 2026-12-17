@@ -206,7 +206,7 @@ export function ChallengePage() {
             <span>
               {lanOk
                 ? "Verbunden mit dem Host. Warte auf den Start – die Seite aktualisiert sich von selbst."
-                : "Keine Verbindung zum Host erkannt. Läuft die Desktop-App auf dem PC deines Bruders?"}
+                : "Keine Verbindung zum Host erkannt. Läuft die Desktop-App auf dem Host-PC?"}
             </span>
           </section>
         </div>
@@ -218,7 +218,7 @@ export function ChallengePage() {
           <div className="label mb-1">1 gegen 1 & mehr</div>
           <h1 className="font-display text-3xl text-slate-50">Challenge-Duell</h1>
           <p className="mt-1 max-w-2xl text-sm text-slate-400">
-            Fordere deinen Bruder (oder bis zu 4 Spieler) heraus: Gleiches Reservat, gleiche Bedingungen – wer am
+            Fordere deine Mitspieler (bis zu 4 Spieler) heraus: Gleiches Reservat, gleiche Bedingungen – wer am
             Ende vorne liegt, gewinnt. Ihr spielt in euren eigenen Spiel-Sessions und tragt jede Erlegung hier ein.
           </p>
         </header>
@@ -245,7 +245,7 @@ export function ChallengePage() {
                   <input
                     value={name}
                     onChange={(e) => setNames(names.map((n, j) => (j === i ? e.target.value : n)))}
-                    placeholder={i === 0 ? "Name Spieler 1, z. B. Gio" : `Name Spieler ${i + 1}`}
+                    placeholder={`Name Spieler ${i + 1}`}
                     className="input h-9 flex-1 text-[12.5px]"
                     aria-label={`Name Spieler ${i + 1}`}
                     maxLength={24}

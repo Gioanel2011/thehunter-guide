@@ -2,6 +2,7 @@ import { useState } from "react";
 import { PawPrint } from "lucide-react";
 import type { Animal } from "../types";
 import { ANIMAL_IMAGES } from "../data/media";
+import { GREAT_ONE_IMAGES } from "../data/greatOneMedia";
 import { classTone, cn } from "../lib/helpers";
 
 /**
@@ -20,7 +21,8 @@ export function AnimalPhoto({
   iconSize?: "sm" | "lg";
 }) {
   const [failed, setFailed] = useState(false);
-  const src = ANIMAL_IMAGES[animal.id];
+  // Great Ones bekommen ihr eigenes Fabled-Bild; fehlt es, greift das normale Tierfoto.
+  const src = (animal.greatOne && GREAT_ONE_IMAGES[animal.id]) || ANIMAL_IMAGES[animal.id];
   const tone = classTone(animal.ammoClass);
 
   if (!src || failed) {
