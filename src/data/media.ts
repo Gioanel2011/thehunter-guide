@@ -182,8 +182,8 @@ export const RESERVE_MAPS: Record<string, MapImage> = {
   "sundarpatan": { src: "maps/sundarpatan.webp", width: 3122, height: 3065 },
   "salzwiesen": { src: "maps/salzwiesen.webp", width: 1280, height: 767 },
   "askiy": { src: "maps/askiy.webp", width: 3489, height: 3488 },
-  // Reservate ohne Wiki-Karte: offizielle Reservats-Embleme als Bild
-  "torr": { src: "maps/torr.webp", width: 802, height: 682 },
-  "intisuyu": { src: "maps/intisuyu.webp", width: 529, height: 415 },
-  "goodnight": { src: "maps/goodnight.webp", width: 575, height: 577 },
+  // Karten der neueren Reservate (aus Kartenkacheln zusammengesetzt, TacMaps) – wie die übrigen 1600 × 1600
+  "torr": { src: "maps/torr.webp", width: 1600, height: 1600 },
+  "intisuyu": { src: "maps/intisuyu.webp", width: 1600, height: 1600 },
+  "goodnight": { src: "maps/goodnight.webp", width: 1600, height: 1600 },
 };

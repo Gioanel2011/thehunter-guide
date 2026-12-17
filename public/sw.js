@@ -1,5 +1,5 @@
 ﻿/* TheHunter Field Guide â€“ Offline-Service-Worker (nur Production) */
-const CACHE = "cotw-guide-v4";
+const CACHE = "cotw-guide-v5";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

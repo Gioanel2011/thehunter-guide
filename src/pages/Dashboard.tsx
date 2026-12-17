@@ -254,7 +254,7 @@ export function Dashboard() {
                     : "border-ridge/60 bg-white/[0.02] hover:border-ridge hover:bg-white/[0.04]"
                 )}
               >
-                <div className="relative h-8 w-8 shrink-0">
+                <div className="relative h-11 w-11 shrink-0">
                   <div className="h-full w-full overflow-hidden rounded-lg border border-ridge/50 bg-black/30">
                     <AnimalPhoto animal={a} className="h-full w-full" />
                   </div>

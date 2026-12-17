@@ -214,11 +214,11 @@ console.log(`Karten: ${RESERVES.filter(([, , f]) => mapInfo[f]).length} (${(mapB
 
 /** Manuelle Ergänzungen für Arten ohne Bild im Wiki (Fotos von Wikimedia Commons). */
 const EXTRA_ANIMALS = ["greater-grison", "black-caiman", "ankole-watusi"];
-/** Reservate ohne Wiki-Karte: offizielle Reservats-Embleme. */
+/** Reservate ohne Wiki-Karte: Karten aus TacMaps-Kacheln (cotw.tictactical.co.uk), 1600 × 1600. */
 const EXTRA_MAPS = [
-  ["torr", 802, 682],
-  ["intisuyu", 529, 415],
-  ["goodnight", 575, 577],
+  ["torr", 1600, 1600],
+  ["intisuyu", 1600, 1600],
+  ["goodnight", 1600, 1600],
 ];
 
 const animalLines = animals
