@@ -1,0 +1,27 @@
+{
+  "name": "TheHunter Field Guide · COTW",
+  "short_name": "Field Guide",
+  "description": "Offline-Nachschlagewerk für theHunter: Call of the Wild – Reservate, Tiere, Waffenklassen und Trophäen-Tracker.",
+  "lang": "de",
+  "start_url": "./#/ueberblick",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b0a",
+  "theme_color": "#0a100e",
+  "categories": ["games", "reference", "utilities"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
